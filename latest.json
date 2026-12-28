@@ -1,4 +1,4 @@
 {
-  "version": "v1.0.0-rc.7",
-  "notes": "Release candidate 7 \u2014 desktop on core v0.3.0-rc.1: suggest-api, probe, shared schema library (app and CLI share one library), seeds-file and shopify fixes, 15 MCP tools. Unsigned on every OS. Download from https://magpiescraper.com/download"
+  "version": "v1.1.0-rc.2",
+  "notes": "Release candidate 2 (Horizon 1 Wave 1.4) — desktop on core v0.3.1: Smart Model Picker & footer quick-switch, Diagnostics doctor & redacted support bundle, multi-tab Scrape workspace & offline PDF/HTML/Markdown file drop, interactive Site Map tree & live glob tester, proxy pool rotation + prompt-injection shield badge + static credential profiles (--as), Ask this page, and per-field cache inspector + active re-synthesize. Unsigned on every OS. Download from https://magpiescraper.com/download"
 }
