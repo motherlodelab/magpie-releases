@@ -1,4 +1,4 @@
 {
-  "version": "v1.1.0-rc.2",
-  "notes": "Release candidate 2 (Horizon 1 Wave 1.4) — desktop on core v0.3.1: Smart Model Picker & footer quick-switch, Diagnostics doctor & redacted support bundle, multi-tab Scrape workspace & offline PDF/HTML/Markdown file drop, interactive Site Map tree & live glob tester, proxy pool rotation + prompt-injection shield badge + static credential profiles (--as), Ask this page, and per-field cache inspector + active re-synthesize. Unsigned on every OS. Download from https://magpiescraper.com/download"
+  "version": "v1.2.0-rc.1",
+  "notes": "Horizon 2 release candidate 1 (desktop on engine v0.4.0): Visual point-and-click Selector Picker & Live Schema Builder, Batch URLs Mode, interactive Dataset Explorer & record-set Run Compare, Local Archive full-text search, Multi-Crawl Queue & Background Job Manager, Advanced calendar Scheduling, Watch CSS scoping + conditional alert rules + quiet hours, Time-Series Trend Charts, Visual Screenshot Diff & Cross-URL Compare, Desktop Recipes UI, Advanced multi-query/multi-engine Search UI, and full Core v0.4.0 parity (durable SQLite webhooks, shared sessions, Ollama host, concurrent Deep Research with corpus grounding, matrices & DOCX/PDF/RIS exports). Unsigned on every OS. Download from https://magpiescraper.com/download"
 }
