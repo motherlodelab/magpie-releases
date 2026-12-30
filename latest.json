@@ -1,4 +1,4 @@
 {
-  "version": "v1.3.0-rc.2",
-  "notes": "Horizon 3 release candidate 2 (desktop on engine v0.5.0): Action Recorder, Projects with per-project scoping and ZIP/SQLite/Markdown export, Visual Pipelines with starter templates, Cache Pack and WASM Plugins UI, Obsidian sync and BYOK Sinks, the read-only SQL Query Bar and Ask This Dataset, the magpie:// URL scheme, a Rich Tray and a local ingest endpoint, and full Core v0.5.0 parity (Go facade, WASM plugin reactor, cache packs, observability, pipelines, projects, benchmarks). Same candidate as rc.1 with one CI fix; rc.1 never published. Unsigned on every OS (SmartScreen / Open Anyway ask once). Download from https://magpiescraper.com/download"
+  "version": "v1.4.0-rc.1",
+  "notes": "Horizon 4 release candidate 1 (desktop on engine v0.7.0): recurring dataset versioning with the read-only changes SQL table, Delta Timeline and correlated row-level alert rules; Git-backed Community Pack and Pipeline Gallery (motherlodelab/magpie-registry); hybrid semantic archive search over local Ollama or BYOK embeddings; Step-Through Pipeline Debugger with offline 0-HTTP Replay from here; and Settings → Data BYO-Storage Workspace Sync (Git / S3 / R2 with OS keyring credentials). Unsigned on every OS (SmartScreen / Open Anyway ask once). Download from https://magpiescraper.com/download"
 }
